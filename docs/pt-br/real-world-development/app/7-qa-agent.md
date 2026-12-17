@@ -32,9 +32,9 @@ Antes de abrir o PR do recurso, você pedirá ao Copilot que crie um perfil de Q
 2. Envie o prompt a seguir ao Copilot para criar o novo agente personalizado:
 
     ```plaintext
-    Create a custom agent named QA in .github/agents/qa.agent.md. It should check features against their issues and agreed requirements, follow the repository instructions, run the quality-checks skill, use Playwright MCP to verify behavior, and add tests when coverage is missing.
+    Crie um agente personalizado chamado QA em .github/agents/qa.agent.md. Ele deve verificar as funcionalidades em relação às issues e aos requisitos acordados, seguir as instruções do repositório, executar a skill quality-checks, usar o MCP do Playwright para validar o comportamento e adicionar testes quando a cobertura estiver incompleta.
 
-    Have it report each requirement as pass, fail, or blocked with supporting evidence. It must ask before changing implementation code, and it must not commit changes or open pull requests. Use the current model and available tools. Just create the profile for now so I can review it.
+    Faça com que ele informe cada requisito como aprovado, reprovado ou bloqueado, com evidências de apoio. Ele deve pedir autorização antes de alterar o código da implementação e não deve fazer commits nem abrir pull requests. Use o modelo atual e as ferramentas disponíveis. Por enquanto, apenas crie o perfil para que eu possa revisá-lo.
     ```
 
 ## Examinar o perfil
@@ -56,7 +56,7 @@ Com o perfil revisado, selecione QA na sessão atual para que ele possa usar a i
 3. Envie o prompt a seguir para pedir que o QA revise o recurso:
 
     ```plaintext
-    Review the filtering feature against the issue and the decisions in our plan. Is it ready for a PR?
+    Revise a funcionalidade de filtragem em relação à issue e às decisões do nosso plano. Ela está pronta para um PR?
     ```
 
 4. Confirme que o QA usa a issue e as decisões de planejamento corretas. Forneça a URL da issue ou qualquer contexto ausente se ele solicitar.

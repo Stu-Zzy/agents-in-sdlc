@@ -68,7 +68,7 @@ Embora os arquivos existentes sejam um bom começo, ainda há algumas lacunas. V
 3. Adicione o seguinte como o último item abaixo desse cabeçalho:
 
    ```plaintext
-   All new TypeScript should contain TSDocs comments for documentation purposes.
+   Todo novo código TypeScript deve incluir comentários TSDoc para fins de documentação.
    ```
 
 O arquivo é salvo automaticamente e está pronto para uso!
@@ -83,7 +83,7 @@ Com o arquivo de instruções atualizado, vamos observar seu impacto sobre o có
 1. Use um prompt para pedir ao Copilot que aplique os arquivos de instruções ao código e o atualize de acordo com os novos requisitos:
 
    ```plaintext
-   We just updated our instructions and code guidance. Can you please update the code you generated to match that guidance?
+   Acabamos de atualizar nossas instruções e orientações de código. Você pode atualizar o código que gerou para que ele siga essas orientações?
    ```
 
 2. Selecione **Changes** no canto superior direito para abrir as alterações de código.
